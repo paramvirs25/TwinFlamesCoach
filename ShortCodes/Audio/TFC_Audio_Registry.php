@@ -467,6 +467,14 @@ class TFC_Audio_Registry {
             ],
         ],
 
+        'conscious_living_desire_behind_desire' => [
+            'title' => 'Desire Behind Desire',
+
+            'hindi' => [
+                'publit' => 'Art-Of-Conscious-Living-2026/7-Desire-behind-desire.mp3',
+            ],
+        ],
+
     ];
 
 
