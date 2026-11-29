@@ -71,7 +71,6 @@ class TFC_Audio_Registry {
 
             'english' => [
                 'publit' => 'Chakra-Balancing/3-Solar-Plexus-Chakra.mp3',
-                'publit' => 'Chakra-Balancing/3-Solar-Plexus-Chakra.mp3',
             ],
         ],
 
