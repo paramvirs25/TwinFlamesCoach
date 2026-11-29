@@ -40,10 +40,12 @@ class TFC_Audio_Registry {
             'title' => 'Root Chakra',
 
             'hindi' => [
+                'google_drive' => '1sFgqO41btfFyHe7BL-2Hvcpd0TFr4p3H',
                 'publit' => 'Chakra-Balancing/1-Root-Chakra-Hindi.mp3',
             ],
 
             'english' => [
+                'google_drive' => '116UO7FAougmh1fu4Je4T0jSJ1WYrTsWW',
                 'publit' => 'Chakra-Balancing/1-Root-Chakra.mp3',
             ],
         ],
@@ -53,10 +55,12 @@ class TFC_Audio_Registry {
             'title' => 'Sacral Chakra',
 
             'hindi' => [
+                'google_drive' => '1RyAW-mS3k-Qq7STyUFXbtxG442MNCpew',
                 'publit' => 'Chakra-Balancing/2-Sacral-chakra-Hindi.mp3',
             ],
 
             'english' => [
+                'google_drive' => '1sYc_tf5lX1BTZZeUNBmmewfny_-3gO4n',
                 'publit' => 'Chakra-Balancing/2-Sacral-Chakra.mp3',
             ],
         ],
@@ -66,10 +70,12 @@ class TFC_Audio_Registry {
             'title' => 'Solar Plexus Chakra',
 
             'hindi' => [
+                'google_drive' => '1YKcDGhwR9uYOoE-Kgzn5r86KURP7_afQ',
                 'publit' => 'Chakra-Balancing/3-Solar-Plexus-Hindi.mp3',
             ],
 
             'english' => [
+                'google_drive' => '1cTgHnKzkpe7nTHOJGuJQorQdE3bneNiM',
                 'publit' => 'Chakra-Balancing/3-Solar-Plexus-Chakra.mp3',
             ],
         ],
@@ -79,6 +85,7 @@ class TFC_Audio_Registry {
             'title' => 'Heart Chakra',
 
             'english' => [
+                'google_drive' => '1sYuf0r9V5NLVWqoYw3a-cdKuFhJn4QOi',
                 'publit' => 'Chakra-Balancing/4-Heart-Chakra.mp3',
             ],
         ],
@@ -88,6 +95,7 @@ class TFC_Audio_Registry {
             'title' => 'Throat Chakra',
 
             'english' => [
+                'google_drive' => '1fmGxKSBKoXl5jw0IXmFCQBbXRjAaURNp',
                 'publit' => 'Chakra-Balancing/5-Throat-Chakra.mp3',
             ],
         ],
@@ -97,6 +105,7 @@ class TFC_Audio_Registry {
             'title' => 'Third Eye Chakra',
 
             'english' => [
+                'google_drive' => '1BdtY6-GUfu9Jst4rrTeuXOITZdj8DSJv',
                 'publit' => 'Chakra-Balancing/6-Third-Eye-Chakra.mp3',
             ],
         ],
@@ -106,6 +115,7 @@ class TFC_Audio_Registry {
             'title' => 'Crown Chakra',
 
             'english' => [
+                'google_drive' => '1sYeulUG8cHVmbbIMHjMj2WxTLUYc1K6V',
                 'publit' => 'Chakra-Balancing/7-Crown-Chakra.mp3',
             ],
         ],
