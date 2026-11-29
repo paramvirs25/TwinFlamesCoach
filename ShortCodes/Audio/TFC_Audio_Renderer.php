@@ -128,6 +128,7 @@ class TFC_Audio_Renderer {
     }
 
 
+    
     /**
      * Render Google Drive audio player.
      */
@@ -137,18 +138,17 @@ class TFC_Audio_Renderer {
             return '';
         }
 
-
         $audio_url = esc_url(
-            'https://members.twinflamescoach.com/audio-proxy/' . $id
+            'https://members.twinflamescoach.com/audio-proxy/' . rawurlencode($id)
         );
 
-
         return sprintf(
-            '<audio controls controlsList="nodownload" style="width: 90%%;">
+            '<audio controls controlsList="nodownload" oncontextmenu="return false;" style="width: 90%%;">
                 <source src="%s" type="audio/mpeg">
                 Your browser does not support the audio element.
             </audio>',
             $audio_url
         );
     }
+
 }

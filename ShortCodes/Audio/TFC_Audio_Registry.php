@@ -7,9 +7,9 @@ class TFC_Audio_Registry {
      * The first available provider will be used.
      */
     private static $provider_priority = [
+        'google_drive',
         'publit',
         'adilo',
-        'google_drive',
     ];
 
 
