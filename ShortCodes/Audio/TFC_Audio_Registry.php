@@ -172,6 +172,7 @@ class TFC_Audio_Registry {
             'title' => 'Four Mirrors',
 
             'hindi' => [
+                'google_drive' => '1sy5Qyx4EEdIO2B70Ak24jMxt14AG0V_b',
                 'publit' => 'Tools/Four-mirrors.mp3',
             ],
         ],
