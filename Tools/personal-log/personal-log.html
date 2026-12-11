@@ -196,6 +196,7 @@
     }
 
     let logappCurrent = null
+    let logappEntryTarget = null
 
     const logappDefaults = ["Calls", "Travel"]
 
@@ -303,7 +304,60 @@
 <span class="logapp-delete">✖</span>
 `
 
-            div.onclick = () => logappOpen(name)
+            // Long press support for mobile and desktop
+
+            let pressTimer = null;
+            let longPressTriggered = false;
+
+            div.style.touchAction = "manipulation";
+            div.style.userSelect = "none";
+
+            div.addEventListener("pointerdown", (e) => {
+
+                if (e.pointerType === "mouse" && e.button !== 0) return;
+
+                clearTimeout(pressTimer);
+
+                pressTimer = setTimeout(() => {
+
+                    longPressTriggered = true;
+
+                    // Open entry form without leaving dashboard
+                    logappOpenEntryPopup(name);
+
+                }, 550);
+
+            });
+
+            div.addEventListener("pointerup", () => {
+                clearTimeout(pressTimer);
+            });
+
+            div.addEventListener("pointerleave", () => {
+                clearTimeout(pressTimer);
+            });
+
+            div.addEventListener("pointercancel", () => {
+                clearTimeout(pressTimer);
+            });
+
+            div.addEventListener("contextmenu", (e) => {
+                e.preventDefault();
+            });
+
+            div.addEventListener("click", (e) => {
+
+                if (longPressTriggered) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    longPressTriggered = false;
+                    return;
+                }
+
+                // Normal tap/click still opens category
+                logappOpen(name);
+
+            });
 
             // div.ondblclick = () => {
             //     let newName = prompt("Edit category name", name)
@@ -343,6 +397,21 @@
 
     });
 
+    function logappOpenEntryPopup(categoryName) {
+
+        logappEntryTarget = categoryName;
+
+        document.getElementById("logappEntryPopup").style.display = "flex";
+
+        const now = new Date();
+
+        document.getElementById("logappEntryDate").value =
+            now.toISOString().split("T")[0];
+
+        document.getElementById("logappEntryTime").value =
+            now.toTimeString().slice(0,5);
+    }
+
     function logappOpen(name) {
 
         // Add a browser history entry when opening a category
@@ -377,17 +446,7 @@
 
         action.innerText = "+"
         action.onclick = () => {
-
-            document.getElementById("logappEntryPopup").style.display = "flex"
-
-            const now = new Date()
-
-            document.getElementById("logappEntryDate").value =
-                now.toISOString().split("T")[0]
-
-            document.getElementById("logappEntryTime").value =
-                now.toTimeString().slice(0,5)
-
+            logappOpenEntryPopup(logappCurrent);
         }
 
         logappRenderEntries()
@@ -455,25 +514,37 @@
 
     function logappAddEntry() {
 
-        let date = document.getElementById("logappEntryDate").value
-        let time = document.getElementById("logappEntryTime").value || "00:00"
-        let person = document.getElementById("logappPersonName").value
-        let text = document.getElementById("logappEntryText").value
+        let date = document.getElementById("logappEntryDate").value;
+        let time = document.getElementById("logappEntryTime").value || "00:00";
+        let person = document.getElementById("logappPersonName").value;
+        let text = document.getElementById("logappEntryText").value;
 
-        if (!text){ text = "✅" }
+        if (!text) {
+            text = "✅";
+        }
 
-        let datetime = date + "T" + time
+        let targetCategory = logappEntryTarget || logappCurrent;
 
-        logappLogs[logappCurrent].entries.push({
+        if (!targetCategory || !logappLogs[targetCategory]) return;
+
+        let datetime = date + "T" + time;
+
+        logappLogs[targetCategory].entries.push({
             date: datetime,
             text: text,
             person: person,
             timestamp: Date.now()
-        })
+        });
 
-        logappSave()
-        logappClosePopups()
-        logappRenderEntries()
+        logappSave();
+        logappClosePopups();
+
+        // Refresh whichever screen is currently being used
+        if (logappCurrent === targetCategory) {
+            logappRenderEntries();
+        } else {
+            logappRenderHome();
+        }
     }
 
     function logappClosePopups() {
@@ -484,6 +555,7 @@
         document.getElementById("logappCategoryName").value = ""
         document.getElementById("logappEntryText").value = ""
         document.getElementById("logappPersonName").value = ""
+        logappEntryTarget = null;
     }
 
     logappRenderHome()
