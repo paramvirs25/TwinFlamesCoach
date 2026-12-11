@@ -391,6 +391,7 @@ class TFC_Audio_Registry {
 
             'hindi' => [
                 'publit' => 'Art-Of-Conscious-Living-2026/1-Remembering-the-observer.mp3',
+                'google_drive' => '1OJWIccMIqKaAj5egExI2LOj6Gt7XbbVC',
             ],
         ],
 
@@ -399,6 +400,7 @@ class TFC_Audio_Registry {
 
             'hindi' => [
                 'publit' => 'Art-Of-Conscious-Living-2026/2-Seeing-Desire.mp3',
+                'google_drive' => '14_nrpmM65H2NVXkWOp6OJUhN2n6yybth',
             ],
         ],
 
@@ -407,6 +409,7 @@ class TFC_Audio_Registry {
 
             'hindi' => [
                 'publit' => 'Art-Of-Conscious-Living-2026/3-Staying-Open-Without-Knowing.mp3',
+                'google_drive' => '1SoVd0o-2bn2yxzAhHQ_5sN_9hO8n_eAG',
             ],
         ],
 
@@ -423,6 +426,7 @@ class TFC_Audio_Registry {
 
             'hindi' => [
                 'publit' => 'Art-Of-Conscious-Living-2026/5-From-Control-to-Inner-Freedom.mp3',
+                'google_drive' => '1fTlJR8wx5Tu9dbfBZdqkBfBPohSLgNFc',
             ],
         ],
 
@@ -431,6 +435,7 @@ class TFC_Audio_Registry {
 
             'hindi' => [
                 'publit' => 'Art-Of-Conscious-Living-2026/6-Expanding-What-I-Think-Is-Possible.mp3',
+                'google_drive' => '1UNzStBqoI6Gx0HXsizGZeAS6ctp09Flg',
             ],
         ],
 
@@ -439,6 +444,14 @@ class TFC_Audio_Registry {
 
             'hindi' => [
                 'publit' => 'Art-Of-Conscious-Living-2026/7-Desire-behind-desire.mp3',
+            ],
+        ],
+
+        'conscious_living_understanding_cost_of_causation' => [
+            'title' => 'Understanding the Cost of Causation',
+
+            'hindi' => [
+                'google_drive' => '1cx_cK153Ct2BlGOxGjDRXH0drf9e5ULF',
             ],
         ],
 
