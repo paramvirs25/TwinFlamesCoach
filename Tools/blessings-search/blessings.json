@@ -1,5 +1,445 @@
 [
   {
+    "header": "🥇266",
+    "name": "दूसरों की अनावश्यक बातचीत के बीच सहजता",
+    "englishName": "Doosron Ki Anavashyak Baatcheet Ke Beech Sahajta",
+    "translatedName": "Maintaining Ease Amid Unnecessary Conversations",
+    "audience": "सभी",
+    "date": "2026-12-17",
+    "description": "Freedom from allowing unnecessary conversations, irrelevant questions or unrelated reactions from others to increase our existing irritation or anger. We remain patient and internally balanced, respond calmly to what is necessary, and gracefully bring a conversation to a close when appropriate.",
+    "keywords": ["unnecessary conversation", "irritation", "anger", "patience", "emotional balance", "calm responses", "conversation boundaries"]
+  },
+  {
+    "header": "🥇266",
+    "name": "अप्रिय परिस्थितियों के प्रति सहज स्वीकार्यता",
+    "englishName": "Apriya Paristhitiyon Ke Prati Sahaj Sweekaryata",
+    "translatedName": "Balanced Acceptance of Unpleasant Situations",
+    "audience": "सभी",
+    "date": "2026-12-17",
+    "description": "Freedom from losing inner peace through disgust, irritation or intense discomfort when encountering unpleasant, dirty or disorganized situations. We accept such circumstances without unnecessary negative reactions and take appropriate action to restore cleanliness and order wherever needed.",
+    "keywords": ["disgust", "unpleasant situations", "dirt", "disorganization", "acceptance", "equanimity", "inner peace", "cleanliness"]
+  },
+  {
+    "header": "🥇266",
+    "name": "उत्साह में बहने के बजाय समग्र निर्णय",
+    "englishName": "Utsaah Mein Behne Ke Bajay Samagra Nirnay",
+    "translatedName": "Making Holistic Decisions Beyond Excitement",
+    "audience": "सभी",
+    "date": "2026-12-17",
+    "description": "Freedom from making decisions under the influence of excitement or enthusiasm without considering practical realities, possible difficulties and the needs of people who may be affected. We pause, distinguish reality from imagination, and consider the possible consequences and everyone's requirements before proceeding wisely.",
+    "keywords": ["excitement", "enthusiasm", "impulsive decisions", "practical thinking", "reality", "consequences", "consideration for others", "discernment"]
+  },
+  {
+    "header": "🥇266",
+    "name": "पर्याप्त तैयारी के बाद कार्य आरंभ करना",
+    "englishName": "Paryapt Taiyari Ke Baad Karya Aarambh Karna",
+    "translatedName": "Beginning Work After Adequate Preparation",
+    "audience": "सभी",
+    "date": "2026-12-17",
+    "description": "Freedom from starting important tasks without understanding the necessary information, resources and possible obstacles, or expecting everything to work out without preparation. We understand the requirements and our readiness, conduct small trials where appropriate, and proceed after making adequate preparations.",
+    "keywords": ["preparation", "readiness", "planning", "resources", "trial", "experimentation", "practical wisdom", "starting work"]
+  },
+  {
+    "header": "🥇266",
+    "name": "आवश्यक जानकारी स्पष्ट रूप से साझा करना",
+    "englishName": "Aavashyak Jaankari Spasht Roop Se Saajha Karna",
+    "translatedName": "Sharing Necessary Information Clearly",
+    "audience": "सभी",
+    "date": "2026-12-17",
+    "description": "Freedom from withholding important information while expecting others to act according to our wishes or deliver a particular result. We communicate all relevant information, needs and expectations honestly and clearly, recognizing that providing the necessary information is also our responsibility.",
+    "keywords": ["clear communication", "information sharing", "transparency", "honesty", "expectations", "responsibility", "misunderstanding"]
+  },
+  {
+    "header": "🥇266",
+    "name": "संसाधनों की स्वतंत्र एवं न्यायपूर्ण उपलब्धता",
+    "englishName": "Sansadhanon Ki Swatantra Evam Nyaypoorn Uplabdhata",
+    "translatedName": "Freedom and Fair Access to Resources",
+    "audience": "सभी",
+    "date": "2026-12-17",
+    "description": "Freedom from excessive control over resources, essential facilities and opportunities by individuals, institutions or systems in ways that restrict people's independence and create unnecessary dependency. We use resources freely and fairly, maintain self-reliance and choose options aligned with our well-being and highest good.",
+    "keywords": ["resources", "freedom", "self-reliance", "independence", "fair access", "dependency", "opportunities", "personal autonomy"]
+  },
+  {
+    "header": "🥇266",
+    "name": "दूसरों की जीवन-यात्रा का सम्मान",
+    "englishName": "Doosron Ki Jeevan-Yatra Ka Samman",
+    "translatedName": "Respecting the Life Journeys of Others",
+    "audience": "सभी",
+    "date": "2026-12-17",
+    "description": "Freedom from comparing other people's circumstances and struggles with our own, minimizing their pain or judging their life journeys through our assumptions. We recognize that every person has different experiences and circumstances, and respect their journey with sensitivity and compassion.",
+    "keywords": ["life journey", "comparison", "struggles", "empathy", "compassion", "judgment", "respect", "understanding others"]
+  },
+  {
+    "header": "🥇266",
+    "name": "प्रत्येक जीव के अस्तित्व एवं निवास का सम्मान",
+    "englishName": "Pratyek Jeev Ke Astitva Evam Nivaas Ka Samman",
+    "translatedName": "Respecting the Existence and Habitats of All Beings",
+    "audience": "सभी",
+    "date": "2026-12-17",
+    "description": "Freedom from interfering unjustly with the peaceful existence, land, homes, natural habitats or independence of individuals, communities, civilizations and living beings for personal gain, expansion or ambition. We respect everyone's right to live safely, freely and peacefully in their own place.",
+    "keywords": ["peaceful existence", "habitat protection", "land rights", "displacement", "human dignity", "animal welfare", "freedom", "respect for all beings"]
+  },
+  {
+    "header": "🥇266",
+    "name": "समस्त जीवों की पीड़ा से मुक्ति",
+    "englishName": "Samast Jeevon Ki Peeda Se Mukti",
+    "translatedName": "Freedom from Suffering for All Living Beings",
+    "audience": "समस्त जीव",
+    "date": "2026-12-17",
+    "description": "May all living beings be free from physical, mental, emotional and every other form of suffering, pain and torment. May no being have to endure unnecessary pain, and may all beings experience safety, freedom, peace, contentment, love and joy.",
+    "keywords": ["all living beings", "freedom from suffering", "pain relief", "compassion", "peace", "safety", "love", "joy", "well-being"]
+  },
+  {
+    "header": "🥇266",
+    "name": "मतभेदों में शक्ति का दुरुपयोग न करना",
+    "englishName": "Matbhedon Mein Shakti Ka Durupyog Na Karna",
+    "translatedName": "Using Power Fairly During Disagreements",
+    "audience": "सभी",
+    "date": "2026-12-17",
+    "description": "Freedom from misusing power, authority or influence to control or harm someone during disagreements, damage their reputation or turn others against them through selective complaints. We address disagreements directly and respectfully, examine facts impartially and consider the other person's perspective before making judgments.",
+    "keywords": ["power misuse", "authority", "social influence", "conflict", "fairness", "impartiality", "reputation", "justice", "human dignity"]
+  },
+  {
+    "header": "🥇266",
+    "name": "अपनी बात के अनुरूप दूसरों के निर्णय स्वीकार करना",
+    "englishName": "Apni Baat Ke Anuroop Doosron Ke Nirnay Sweekar Karna",
+    "translatedName": "Accepting Others' Decisions in Response to Our Own Words",
+    "audience": "सभी",
+    "date": "2026-12-17",
+    "description": "Freedom from feeling shocked, hurt or disappointed when others respond to our words, expressed wishes or stated conditions with decisions of their own, and from refusing to recognize their equal freedom. We remain aware of the possible consequences of our words and extend to others the same freedom and rights we expect for ourselves.",
+    "keywords": ["personal freedom", "mutual rights", "consequences", "double standards", "acceptance", "decision-making", "equality", "emotional maturity"]
+  },
+  {
+    "header": "🥇266",
+    "name": "अप्रत्यक्ष अपेक्षाओं का वास्तविक आशय समझना",
+    "englishName": "Apratyaksh Apekshaon Ka Vastavik Aashay Samajhna",
+    "translatedName": "Understanding the Meaning Behind Indirect Expectations",
+    "audience": "सभी",
+    "date": "2026-12-17",
+    "description": "Freedom from feeling compelled by indirect expectations, hints, complaints or social pressure, and from neglecting our own wishes and circumstances to fulfil what others expect. We understand the possible meaning behind people's words and signals, distinguish their expectations from our responsibilities, and make decisions that respect our freedom and boundaries.",
+    "keywords": ["indirect expectations", "hints", "social pressure", "boundaries", "personal freedom", "responsibility", "discernment", "self-respect"]
+  },
+  {
+    "header": "🥇266",
+    "name": "कठोर आंतरिक संवाद से मुक्ति",
+    "englishName": "Kathor Aantarik Samvaad Se Mukti",
+    "translatedName": "Freedom from Harsh Inner Self-Talk",
+    "audience": "सभी",
+    "date": "2026-12-17",
+    "description": "Freedom from judging ourselves as unworthy, inferior or unsuccessful because of our mistakes and shortcomings, undervaluing our achievements or maintaining insulting inner self-talk. We distinguish constructive self-reflection from harsh self-criticism, learn from mistakes and maintain self-respect, compassion and patience towards ourselves.",
+    "keywords": ["self-talk", "self-criticism", "self-worth", "self-respect", "self-compassion", "mistakes", "self-acceptance", "inner dialogue"]
+  },
+  {
+    "header": "🥇266",
+    "name": "स्वयं को साबित किए बिना चुनौतियाँ स्वीकार करना",
+    "englishName": "Swayam Ko Saabit Kiye Bina Chunautiyan Sweekar Karna",
+    "translatedName": "Accepting Challenges Without Needing to Prove Ourselves",
+    "audience": "सभी",
+    "date": "2026-12-17",
+    "description": "Freedom from accepting challenges merely to prove ourselves when others question our abilities, while ignoring our genuine interests and possible risks. We evaluate the purpose, consequences and our own well-being before accepting a challenge, and develop our abilities through our own goals and inner motivation.",
+    "keywords": ["self-validation", "proving oneself", "challenges", "peer pressure", "self-worth", "personal goals", "discernment", "inner motivation"]
+  },
+  {
+    "header": "🥇266",
+    "name": "दूसरों के वास्तविक प्रयासों को पहचानना",
+    "englishName": "Doosron Ke Vaastavik Prayaason Ko Pehchanna",
+    "translatedName": "Recognizing the Genuine Efforts of Others",
+    "audience": "सभी",
+    "date": "2026-12-17",
+    "description": "Freedom from being overly influenced by other people's words and verbal assurances while overlooking their actual efforts, actions and support. We assess both words and behaviour impartially and recognize the genuine value of the contributions others make.",
+    "keywords": ["actions over words", "verbal assurances", "genuine efforts", "contribution", "support", "honest assessment", "relationships", "recognition"]
+  },
+  {
+    "header": "🥇266",
+    "name": "अपने प्रयासों एवं सहयोग का उचित मूल्य",
+    "englishName": "Apne Prayaason Evam Sahyog Ka Uchit Moolya",
+    "translatedName": "Recognizing the True Value of Our Own Efforts",
+    "audience": "सभी",
+    "date": "2026-12-17",
+    "description": "Freedom from undervaluing our genuine efforts and contributions or considering ourselves inadequate because we cannot fulfil every verbal expectation others express. We recognize our actual contributions, remain comfortable with our abilities and limitations, and do not judge ourselves solely through other people's expectations.",
+    "keywords": ["self-worth", "personal contribution", "efforts", "expectations", "inadequacy", "self-acceptance", "boundaries", "self-respect"]
+  },
+  {
+    "header": "🥇266",
+    "name": "जीवन की सहजता एवं सुंदरता का आनंद",
+    "englishName": "Jeevan Ki Sahajta Evam Sundarta Ka Anand",
+    "translatedName": "Enjoying the Simplicity and Beauty of Life",
+    "audience": "सभी",
+    "date": "2026-12-17",
+    "description": "Freedom from applying analysis and fault-finding to every area of life until we can no longer appreciate the beauty and joy in people, objects and experiences. We use our analytical abilities where needed and allow ourselves to experience art, music, nature, people and ordinary moments without unnecessary analysis.",
+    "keywords": ["overthinking", "overanalysis", "fault-finding", "life enjoyment", "beauty", "music", "nature", "mindfulness", "spontaneity"]
+  },
+  {
+    "header": "🥇266",
+    "name": "दूसरों के अनुभवों से सीखना",
+    "englishName": "Doosron Ke Anubhavon Se Seekhna",
+    "translatedName": "Learning from the Experiences of Others",
+    "audience": "सभी",
+    "date": "2026-12-17",
+    "description": "Freedom from believing that we must personally experience injury, loss, pain or hardship before learning an important lesson and making changes. We learn from the experiences, mistakes and consequences faced by others, recognize potential risks and make positive changes in our own decisions and behaviour.",
+    "keywords": ["learning from others", "life lessons", "mistakes", "preventing harm", "experience", "wisdom", "personal growth", "decision-making"]
+  },
+  {
+    "header": "🥇266",
+    "name": "उम्र एवं शारीरिक क्षमता के अनुरूप गतिविधियाँ",
+    "englishName": "Umra Evam Sharirik Kshamta Ke Anuroop Gatividhiyan",
+    "translatedName": "Choosing Physical Activities According to Age and Ability",
+    "audience": "सभी",
+    "date": "2026-12-17",
+    "description": "Freedom from continuing exercise, gym, sports and other physical activities at the intensity of our younger years without recognizing changes in age and physical capacity. We choose activities appropriate to our current fitness and health, recognize our body's limitations early, and enjoy physical movement without unnecessary fear or excessive strain.",
+    "keywords": ["ageing", "physical activity", "exercise", "fitness", "sports", "injury prevention", "body awareness", "physical capacity"]
+  },
+  {
+    "header": "🥇266",
+    "name": "भावनाओं की जिम्मेदारी एवं आत्म-नियमन",
+    "englishName": "Bhaavnaon Ki Jimmedari Evam Aatma-Niyantran",
+    "translatedName": "Emotional Self-Regulation and Responsibility",
+    "audience": "सभी",
+    "date": "2026-12-17",
+    "description": "Freedom from hurting others through insults, abusive language, shouting, creating scenes or uncontrolled reactions when emotionally hurt or agitated. We recognize emotional intensity early, pause before reacting and express anger, hurt and disagreement firmly but respectfully while protecting the emotional safety and dignity of others.",
+    "keywords": ["emotional regulation", "anger management", "shouting", "verbal abuse", "self-control", "respectful communication", "emotional safety", "responsibility"]
+  },
+  {
+    "header": "🥇266",
+    "name": "जीवन के परिवर्तनों में आंतरिक स्थिरता",
+    "englishName": "Jeevan Ke Parivartanon Mein Aantarik Sthirta",
+    "translatedName": "Inner Stability During Major Life Changes",
+    "audience": "सभी",
+    "date": "2026-12-17",
+    "description": "Freedom from becoming mentally unstable or clinging to the old way of life when several major changes occur together, including changes in relationships, places and lifestyle. We lovingly let go of past circumstances, accept the present and face new situations with patience, trust and inner stability.",
+    "keywords": ["life changes", "uncertainty", "transition", "letting go", "relationships", "lifestyle changes", "inner stability", "adaptability"]
+  },
+  {
+    "header": "🥇266",
+    "name": "अपनों से दूर होकर भी सहज रहना",
+    "englishName": "Apnon Se Door Hokar Bhi Sahaj Rehna",
+    "translatedName": "Remaining at Ease Away from Familiar Places and Loved Ones",
+    "audience": "सभी",
+    "date": "2026-12-17",
+    "description": "Freedom from excessive sadness, emptiness, insecurity or an intense desire to return to our old life when away from our hometown, home, loved ones, friends and familiar routines. We retain love and gratitude for our memories and relationships while welcoming new places and circumstances with openness and ease.",
+    "keywords": ["homesickness", "separation", "family", "friends", "familiar surroundings", "adaptability", "belonging", "emotional independence"]
+  },
+  {
+    "header": "🥇266",
+    "name": "प्रतिफल की अपेक्षा के बिना सत्कर्म",
+    "englishName": "Pratifal Ki Apeksha Ke Bina Satkarm",
+    "translatedName": "Doing Good Without Expecting a Guaranteed Reward",
+    "audience": "सभी",
+    "date": "2026-12-17",
+    "description": "Freedom from expecting immediate rewards, favourable circumstances or recognition in return for good behaviour, honesty and goodwill, and from feeling disappointed when these do not arrive. We act according to truth, love, wisdom and our highest values while taking responsibility for our actions without making goodness conditional on a particular reward.",
+    "keywords": ["good deeds", "karma", "expectations", "rewards", "honesty", "goodwill", "selfless action", "spiritual wisdom"]
+  },
+  {
+    "header": "🥇266",
+    "name": "जीवन के गहरे सिद्धांतों की व्यापक समझ",
+    "englishName": "Jeevan Ke Gahre Siddhanton Ki Vyapak Samajh",
+    "translatedName": "A Broader Understanding of Life's Deeper Principles",
+    "audience": "सभी",
+    "date": "2026-12-17",
+    "description": "Freedom from interpreting every life situation only through external events, simple rules, good or bad outcomes, rewards and punishments, or assuming that our limited perspective is the complete truth. We understand situations in their wider context, including their complexities, realities and deeper lessons, allowing our awareness and wisdom to grow.",
+    "keywords": ["deeper understanding", "life principles", "consciousness", "perspective", "complexity", "life lessons", "wisdom", "spiritual growth"]
+  },
+  {
+    "header": "🥇266",
+    "name": "बच्चों की सहज ऊर्जा एवं जिज्ञासा का सम्मान",
+    "englishName": "Bachchon Ki Sahaj Urja Evam Jigyasa Ka Samman",
+    "translatedName": "Respecting Children's Natural Energy and Curiosity",
+    "audience": "माता-पिता एवं अभिभावक",
+    "date": "2026-12-17",
+    "description": "Freedom from immediately turning to phones or screens to stop children's natural playfulness, noise or curious activities. We understand their energy and curiosity with patience and guide them through play, conversation, creative activities and loving companionship.",
+    "keywords": ["children", "parenting", "curiosity", "playfulness", "screen dependency", "phone addiction", "creative activities", "parental guidance"]
+  },
+  {
+    "header": "🥇266",
+    "name": "संतान संबंधी परिस्थितियों में हीनभावना से मुक्ति",
+    "englishName": "Santaan Sambandhi Paristhitiyon Mein Heenbhaavna Se Mukti",
+    "translatedName": "Freedom from Inferiority Around Parenthood and Family Expectations",
+    "audience": "सभी",
+    "date": "2026-12-17",
+    "description": "Freedom from feeling guilty, incomplete or inferior because of delays in having children, inability to have children or the personal decision not to have children, especially when facing questions, taunts or criticism from family and society. We accept our personal circumstances and decisions with self-respect and emotional freedom while respecting the choices and circumstances of others.",
+    "keywords": ["childlessness", "parenthood", "fertility", "social pressure", "family expectations", "not having children", "self-worth", "emotional freedom"]
+  },
+  {
+    "header": "🥇266",
+    "name": "अनुकूल साथी के साथ संतोषजनक यौन जीवन",
+    "englishName": "Anukool Saathi Ke Saath Santoshjanak Yaun Jeevan",
+    "translatedName": "A Satisfying Sexual Life with a Compatible Partner",
+    "audience": "वयस्क",
+    "date": "2026-12-17",
+    "description": "Freedom from prolonged dissatisfaction caused by a lack of sexual compatibility between our natural sexual needs and desires for intimacy and those of our partner. We experience satisfying sexual intimacy with a compatible partner through mutual attraction, comfort, enjoyment and consent, where both individuals' desires and expressions are naturally aligned.",
+    "keywords": ["sexual needs", "sexual compatibility", "intimacy", "compatible partner", "mutual attraction", "sexual satisfaction", "consent", "adult relationships"]
+  },
+  {
+    "header": "🥇266",
+    "name": "आध्यात्मिकता के साथ शारीरिक आवश्यकताओं की स्वीकृति",
+    "englishName": "Adhyatmikta Ke Saath Sharirik Aavashyaktaon Ki Sweekriti",
+    "translatedName": "Accepting Physical Needs Alongside Spiritual Growth",
+    "audience": "वयस्क",
+    "date": "2026-12-17",
+    "description": "Freedom from suppressing, denying or unnecessarily avoiding natural human, emotional and physical needs, especially the desire for sexual intimacy, while progressing in spiritual practice. We accept our human needs without guilt or unnecessary hesitation and experience intimacy in a balanced way through mutual attraction, comfort and consent.",
+    "keywords": ["spirituality", "sexual intimacy", "human needs", "physical needs", "spiritual practice", "guilt", "acceptance", "consent", "balanced living"]
+  },
+  {
+    "header": "🥇266",
+    "name": "संबंधों में आकर्षण एवं अपेक्षाओं का अंतर पहचानना",
+    "englishName": "Sambandhon Mein Aakarshan Evam Apekshaon Ka Antar Pehchanna",
+    "translatedName": "Recognizing Differences in Attraction and Expectations",
+    "audience": "वयस्क",
+    "date": "2026-12-17",
+    "description": "Freedom from continuing to develop a friendship or close relationship without understanding each other's genuine emotional and physical expectations when those desires may differ. We recognize our own wishes and the other person's expectations in time, communicate honestly when romantic or sexual intimacy is not mutually desired, and avoid creating false hopes while respecting each other's time and feelings.",
+    "keywords": ["relationship expectations", "romantic attraction", "sexual expectations", "friendship", "emotional intimacy", "honest communication", "consent", "boundaries"]
+  },
+  {
+    "header": "🥇266",
+    "name": "अंतरंग स्वास्थ्य संबंधी आवश्यकताओं को सहजता से स्वीकारना",
+    "englishName": "Antarang Swasthya Sambandhi Aavashyaktaon Ko Sahajta Se Sweekarna",
+    "translatedName": "Comfortably Addressing Intimate Health Needs",
+    "audience": "वयस्क",
+    "date": "2026-12-17",
+    "description": "Freedom from avoiding appropriate medical advice because of shame, embarrassment or fear of judgment about physical or intimate health concerns and discomfort. We communicate openly with healthcare professionals, accept necessary examinations and treatment, and seek appropriate solutions for our own and our partner's health and physical well-being.",
+    "keywords": ["intimate health", "sexual health", "medical advice", "shame", "embarrassment", "doctor consultation", "healthcare", "physical well-being"]
+  },
+  {
+    "header": "🥇266",
+    "name": "प्रेमपूर्ण संगति के लिए जीवनशैली में लचीलापन",
+    "englishName": "Prempoorn Sangati Ke Liye Jeevanshaili Mein Lachilapan",
+    "translatedName": "Lifestyle Flexibility for Loving Companionship",
+    "audience": "सभी",
+    "date": "2026-12-17",
+    "description": "Freedom from remaining tied to one place, established routine and familiar lifestyle despite loneliness or insufficient companionship. We remain open to changing our residence, daily routine and lifestyle according to our circumstances, welcome opportunities to visit loved ones or invite them to stay with us, and spend time where love, belonging and joyful companionship are available.",
+    "keywords": ["loneliness", "companionship", "lifestyle changes", "flexibility", "relocation", "loved ones", "belonging", "quality time"]
+  },
+  {
+    "header": "🥇266",
+    "name": "मानवीय सीमाओं एवं अनजानी चूकों की स्वीकृति",
+    "englishName": "Maanaviya Seemaon Evam Anjaani Chookon Ki Sweekriti",
+    "translatedName": "Accepting Human Limitations and Unintentional Mistakes",
+    "audience": "सभी",
+    "date": "2026-12-17",
+    "description": "Freedom from blaming ourselves or others, complaining or remaining trapped in regret when something is misunderstood, forgotten, not fully learned or unintentionally handled incorrectly. We recognize that no one can understand, remember or manage everything perfectly, accept what has happened, learn where needed and move forward without carrying unnecessary mental burdens.",
+    "keywords": ["human limitations", "forgetfulness", "mistakes", "regret", "self-forgiveness", "acceptance", "learning", "moving forward"]
+  },
+  {
+    "header": "🥇266",
+    "name": "विशेष बच्चे के कल्याण के अनुरूप वातावरण चुनना",
+    "englishName": "Vishesh Bachche Ke Kalyan Ke Anuroop Vatavaran Chunna",
+    "translatedName": "Choosing an Environment That Supports a Special Child's Well-Being",
+    "audience": "विशेष बच्चों के माता-पिता एवं अभिभावक",
+    "date": "2026-12-17",
+    "description": "Freedom from remaining attached to convenience, familiar surroundings or existing living arrangements when a special child's needs may require a change of place or environment. We choose surroundings according to the child's specific needs, health, comfort and overall well-being, considering professional advice and practical circumstances when making decisions in the child's best interests.",
+    "keywords": ["special needs child", "child well-being", "environment", "relocation", "parenting", "caregiving", "health", "best interests"]
+  },
+  {
+    "header": "🥇266",
+    "name": "आध्यात्मिकता के साथ सांसारिक जीवन का आनंद",
+    "englishName": "Adhyatmikta Ke Saath Sansarik Jeevan Ka Anand",
+    "translatedName": "Enjoying Family and Everyday Life Alongside Spiritual Practice",
+    "audience": "सभी",
+    "date": "2026-12-17",
+    "description": "Freedom from the fear or mistaken belief that Kundalini awakening and spiritual practice require us to abandon family life, children or worldly responsibilities. We understand that spiritual growth does not mean withdrawing from life and learn to fulfil our relationships, work and responsibilities with greater love, awareness and balance.",
+    "keywords": ["Kundalini awakening", "spiritual practice", "family life", "worldly responsibilities", "spiritual growth", "balanced living", "conscious living"]
+  },
+  {
+    "header": "🥇266",
+    "name": "वित्तीय संस्थानों की निष्पक्ष एवं पारदर्शी जानकारी",
+    "englishName": "Vittiya Sansthaanon Ki Nishpaksh Evam Paardarshi Jaankari",
+    "translatedName": "Fair and Transparent Information from Financial Institutions",
+    "audience": "वित्तीय संस्थान एवं ऋण प्रदाता",
+    "date": "2026-12-17",
+    "description": "Freedom from providing customers with incomplete or misleading information about interest, charges, payment options and financial conditions while prioritizing institutional interests. All financial institutions and lenders clearly explain interest rates, fixed and floating rates, additional payments, prepayment and foreclosure charges, loan tenure and available options before customers take a loan, helping them make informed financial decisions.",
+    "keywords": ["financial institutions", "loan transparency", "interest rates", "fixed rate", "floating rate", "prepayment charges", "foreclosure charges", "customer rights", "financial awareness"]
+  },
+  {
+    "header": "🥇266",
+    "name": "संतान के दूर जाने पर भी जीवन में आनंद",
+    "englishName": "Santaan Ke Door Jaane Par Bhi Jeevan Mein Anand",
+    "translatedName": "Maintaining Joy and Purpose When Children Live Away",
+    "audience": "माता-पिता",
+    "date": "2026-12-17",
+    "description": "Freedom from becoming sad at the thought of children moving away, fearing that life and home will become empty or uninteresting without them, or connecting our daily happiness entirely to their presence. We lovingly accept their independence and new life stages while continuing to experience joy, purpose and enthusiasm through our own interests, relationships and personal growth.",
+    "keywords": ["children moving away", "empty nest", "parental attachment", "independent children", "purpose in life", "loneliness", "personal growth", "joy"]
+  },
+  {
+    "header": "🥇266",
+    "name": "आध्यात्मिक उन्नति के अनुकूल संगति चुनना",
+    "englishName": "Adhyatmik Unnati Ke Anukool Sangati Chunna",
+    "translatedName": "Choosing Supportive Company for Spiritual Growth",
+    "audience": "सभी",
+    "date": "2026-12-17",
+    "description": "Freedom from unknowingly being influenced by environments and negative influences that obstruct our spiritual growth, positive habits and inner development. We choose company and surroundings that encourage awareness, wisdom, spiritual practice and personal growth, while remaining grounded in our values and priorities.",
+    "keywords": ["spiritual growth", "satsang", "positive company", "environment", "negative influence", "spiritual practice", "consciousness", "positive habits"]
+  },
+  {
+    "header": "🥇266",
+    "name": "विशेष बच्चों के सुरक्षित भविष्य की उचित व्यवस्था",
+    "englishName": "Vishesh Bachchon Ke Surakshit Bhavishya Ki Uchit Vyavastha",
+    "translatedName": "Ensuring a Secure Future for Special Needs Children",
+    "audience": "विशेष बच्चों के माता-पिता एवं अभिभावक",
+    "date": "2026-12-17",
+    "description": "Freedom from constant anxiety about a special child's future, safety and livelihood, particularly the fear of who will care for the child when we are no longer present. We make suitable arrangements during our lifetime for trustworthy caregivers, financial resources and support systems, so that responsible and compassionate people can continue to protect the child's needs, dignity and well-being.",
+    "keywords": ["special needs child", "future care", "long-term planning", "caregivers", "financial security", "guardianship", "child safety", "parental concerns"]
+  },
+  {
+    "header": "🥇266",
+    "name": "स्वस्थ एवं परिपक्व संबंध के लिए स्वयं को तैयार करना",
+    "englishName": "Swasth Evam Paripakva Sambandh Ke Liye Swayam Ko Taiyar Karna",
+    "translatedName": "Preparing Ourselves for a Healthy and Mature Relationship",
+    "audience": "सभी",
+    "date": "2026-12-17",
+    "description": "Freedom from entering relationships without addressing unresolved emotional difficulties, past wounds and traumatic experiences, or expecting a partner to be solely responsible for our emotional healing. We understand our mental, emotional and physical condition, work on ourselves where needed and accept appropriate yoga, counselling, therapy or medical guidance while building relationships based on love, participation and mutual growth.",
+    "keywords": ["healthy relationships", "emotional healing", "past trauma", "unresolved issues", "self-work", "counselling", "therapy", "relationship readiness"]
+  },
+  {
+    "header": "🥇266",
+    "name": "प्राप्त अवसरों एवं संबंधों को संभालना",
+    "englishName": "Praapt Avasaron Evam Sambandhon Ko Sambhalna",
+    "translatedName": "Wisely Nurturing the Opportunities and Relationships We Receive",
+    "audience": "सभी",
+    "date": "2026-12-17",
+    "description": "Freedom from losing things, relationships and opportunities we have long desired because we are unable to manage them appropriately after receiving them. We recognize the value of money, family, relationships, freedom, opportunities and comforts, and develop the maturity to care for, respect and sustain what we receive with love, gratitude and wisdom.",
+    "keywords": ["opportunities", "relationships", "responsibility", "gratitude", "sustaining success", "money", "family", "personal growth", "maturity"]
+  },
+  {
+    "header": "🥇266",
+    "name": "वर्तमान क्षण को प्रत्यक्ष रूप से जीना",
+    "englishName": "Vartamaan Kshan Ko Pratyaksh Roop Se Jeena",
+    "translatedName": "Experiencing and Enjoying the Present Moment Directly",
+    "audience": "सभी",
+    "date": "2026-12-17",
+    "description": "Freedom from becoming so occupied with recording important and beautiful moments that we miss their actual experience and enjoyment. We remain fully aware of the present, directly experience the sights, sounds and emotions around us, and use recording thoughtfully without allowing it to replace living the moment.",
+    "keywords": ["present moment", "mindfulness", "recording", "photography", "video recording", "presence", "awareness", "enjoying life"]
+  },
+  {
+    "header": "🥇266",
+    "name": "अनावश्यक खरीदारी की बाध्यता से मुक्ति",
+    "englishName": "Anavashyak Khareedaari Ki Baadhyata Se Mukti",
+    "translatedName": "Freedom from the Compulsion to Buy Unnecessary Things",
+    "audience": "सभी",
+    "date": "2026-12-17",
+    "description": "Freedom from feeling that we must buy something whenever we visit a shop, market, city or country, even when there is no genuine need. We enjoy places and journeys without feeling obligated to purchase anything and make purchases only according to our actual needs, preferences and wisdom.",
+    "keywords": ["unnecessary shopping", "compulsive buying", "shopping habits", "impulse purchases", "travel", "financial awareness", "consumer behaviour", "contentment"]
+  },
+  {
+    "header": "🥇266",
+    "name": "गुरु के प्रेम एवं कृपा को तुलना से न देखना",
+    "englishName": "Guru Ke Prem Evam Kripa Ko Tulna Se Na Dekhna",
+    "translatedName": "Experiencing the Guru's Love and Grace Beyond Comparison",
+    "audience": "शिष्य एवं साधक",
+    "date": "2026-12-17",
+    "description": "Freedom from comparing ourselves with other disciples when the Guru gives them love, attention, guidance, opportunities or importance, and from feeling less important, jealous or insecure. We understand that every disciple has a different spiritual journey, set of needs and relationship with the Guru, and deepen our own faith, gratitude, reverence and surrender without treating grace as a competition.",
+    "keywords": ["Guru", "Guru's grace", "disciples", "spiritual comparison", "jealousy", "insecurity", "faith", "devotion", "surrender"]
+  },
+  {
+    "header": "🥇266",
+    "name": "अपेक्षा पूरी न होने पर भी गुरु में विश्वास",
+    "englishName": "Apeksha Poori Na Hone Par Bhi Guru Mein Vishwas",
+    "translatedName": "Maintaining Trust in the Guru When Expectations Remain Unfulfilled",
+    "audience": "शिष्य एवं साधक",
+    "date": "2026-12-17",
+    "description": "Freedom from distancing ourselves from the Guru, weakening our spiritual practice or withdrawing without appropriate communication when a wish or expectation connected with the Guru remains unfulfilled. We express our feelings and expectations respectfully, seek guidance and remain patient, without making the fulfilment of one expectation the measure of the Guru's grace or our spiritual relationship.",
+    "keywords": ["Guru", "unfulfilled expectations", "faith", "trust", "spiritual relationship", "communication", "patience", "devotion", "spiritual practice"]
+  },
+  {
     "header": "🥇265",
     "name": "स्त्री शरीर की सहजता एवं यौन ऊर्जा के प्रति सम्मानपूर्ण जागरूकता",
     "englishName": "Stri Shareer Ki Sahajta Evam Yaun Urja Ke Prati Sammanpurn Jagrukta",
