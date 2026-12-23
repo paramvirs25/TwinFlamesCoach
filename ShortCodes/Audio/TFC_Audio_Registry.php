@@ -455,6 +455,14 @@ class TFC_Audio_Registry {
             ],
         ],
 
+        'conscious_living_receiving_without_judgment' => [
+            'title' => 'Receiving Without Judgment',
+
+            'hindi' => [
+                'google_drive' => '1sqbTxl7pQlxlCTiQi1ijjCx2oM7gH2Um',
+            ],
+        ],
+
     ];
 
 
