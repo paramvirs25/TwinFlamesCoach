@@ -451,6 +451,7 @@ class TFC_Audio_Registry {
             'title' => 'Understanding the Cost of Causation',
 
             'hindi' => [
+                'publit' => 'Art-Of-Conscious-Living-2026/8-Understanding-the-Cost-of-Causation.mp3',
                 'google_drive' => '1cx_cK153Ct2BlGOxGjDRXH0drf9e5ULF',
             ],
         ],
@@ -459,6 +460,7 @@ class TFC_Audio_Registry {
             'title' => 'Receiving Without Judgment',
 
             'hindi' => [
+                'publit' => 'Art-Of-Conscious-Living-2026/9-Receiving-Without-Judgment.mp3',
                 'google_drive' => '1sqbTxl7pQlxlCTiQi1ijjCx2oM7gH2Um',
             ],
         ],
